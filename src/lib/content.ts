@@ -91,9 +91,9 @@ export const navLinks = [
   { label: "For Retailers", href: "/#retailers" },
   // { label: "For Brands", href: "/#brands" },
   { label: "Brands", href: "/#brand-partners" },
-  // { label: "Locations", href: "/#locations" },
-  { label: "How It Works", href: "/#how-it-works" },
+   { label: "How It Works", href: "/#how-it-works" },
   { label: "Case Studies", href: "/#case-studies" },
+  { label: "Locations", href: "/#locations" },
   { label: "FAQ", href: "/#faq" },
 ] as const;
 
