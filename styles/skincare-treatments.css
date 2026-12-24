@@ -1,0 +1,113 @@
+/* Skincare Treatments Component Styles */
+
+.treatment-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+  transition: transform 0.3s ease;
+  height: 100%;
+}
+
+.treatment-card:hover .treatment-image {
+  transform: scale(1.05);
+}
+
+.treatment-image {
+  transition: transform 0.5s ease;
+}
+
+.location-marker {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 48px;
+  height: 48px;
+  background-color: #FF5722;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.treatment-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.5rem;
+  background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 100%);
+  color: white;
+}
+
+.treatment-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.treatment-subtitle {
+  font-size: 0.875rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.arrow-link {
+  font-size: 1.25rem;
+  font-weight: 300;
+}
+
+/* Swiper Specific Styles */
+.skincare-treatments-swiper {
+  padding-bottom: 50px;
+}
+
+/* Custom navigation buttons */
+.skincare-treatments-swiper .swiper-button-next,
+.skincare-treatments-swiper .swiper-button-prev {
+  color: #1e3a31;
+  background-color: rgba(255, 255, 255, 0.8);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.skincare-treatments-swiper .swiper-button-next:after,
+.skincare-treatments-swiper .swiper-button-prev:after {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Custom pagination bullets */
+.skincare-treatments-swiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background-color: #1e3a31;
+  opacity: 0.5;
+}
+
+.skincare-treatments-swiper .swiper-pagination-bullet-active {
+  opacity: 1;
+  background-color: #1e3a31;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .skincare-treatments-swiper .swiper-button-next,
+  .skincare-treatments-swiper .swiper-button-prev {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .skincare-treatments-swiper .swiper-button-next:after,
+  .skincare-treatments-swiper .swiper-button-prev:after {
+    font-size: 14px;
+  }
+  
+  .treatment-title {
+    font-size: 1.25rem;
+  }
+}

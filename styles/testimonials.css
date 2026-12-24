@@ -1,0 +1,52 @@
+/* Testimonials Slider Custom Styles */
+
+.testimonial-swiper {
+  padding-bottom: 40px !important;
+}
+
+.testimonial-swiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #2b614f;
+  opacity: 0.5;
+}
+
+.testimonial-swiper .swiper-pagination-bullet-active {
+  background: #2b614f;
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+.testimonial-swiper .swiper-button-next,
+.testimonial-swiper .swiper-button-prev {
+  color: #2b614f;
+  width: 40px;
+  height: 40px;
+  background: rgba(233, 246, 233, 0.7);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.testimonial-swiper .swiper-button-next:after,
+.testimonial-swiper .swiper-button-prev:after {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.testimonial-swiper .swiper-button-next {
+  right: 10px;
+}
+
+.testimonial-swiper .swiper-button-prev {
+  left: 10px;
+}
+
+@media (max-width: 768px) {
+  .testimonial-swiper .swiper-button-next,
+  .testimonial-swiper .swiper-button-prev {
+    display: none;
+  }
+}
+

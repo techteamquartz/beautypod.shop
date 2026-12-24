@@ -1,0 +1,60 @@
+/* Top Selling Products slider styles */
+
+.top-products-swiper {
+  position: relative;
+  padding-bottom: 40px;
+}
+
+/* Center arrows on the product image box (not the whole card + text) */
+.top-selling-slider .swiper-button-prev,
+.top-selling-slider .swiper-button-next {
+  width: 40px;
+  height: 40px;
+  margin-top: 0;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  /* Half of image box height (220px) */
+  top: 110px;
+  transform: translateY(-50%);
+  z-index: 10;
+  color: #333;
+}
+
+.top-selling-slider .swiper-button-prev {
+  left: 4px;
+}
+
+.top-selling-slider .swiper-button-next {
+  right: 4px;
+}
+
+@media (min-width: 768px) {
+  .top-selling-slider .swiper-button-prev,
+  .top-selling-slider .swiper-button-next {
+    /* Half of image box height (240px) */
+    top: 120px;
+  }
+}
+
+.top-selling-slider .swiper-button-prev::after,
+.top-selling-slider .swiper-button-next::after {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.top-products-swiper .swiper-pagination {
+  bottom: 0;
+}
+
+.top-products-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background-color: #d9d9d9;
+  opacity: 1;
+}
+
+.top-products-swiper .swiper-pagination-bullet-active {
+  background-color: #2b614f;
+}
