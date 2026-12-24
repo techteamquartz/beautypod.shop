@@ -10,7 +10,7 @@ export const homeSlideData = [
     contentAlign: "center",
     message:
       "BeautyPod blends expert care with AI-driven skin analysis to offer natural, personalized treatments. We focus on clean beauty, balance, and real results.",
-    imgUrl: "/banners/1.png",
+    imgUrl: "/banners/1.webp",
     btnColor: "secondary",
     titleColor: APP_COLORS.white,
     contentColor: APP_COLORS.white,
@@ -24,7 +24,7 @@ export const homeSlideData = [
     title: "Experience Skincare Like Never Before",
     message:
       "Step into our immersive studio, where advanced AI technology meets luxurious skincare treatments. Discover personalized consultations, in-depth skin analyses, and curated treatments that address your specific skin needs. Experience the future of skincare in a setting designed to pamper and transform",
-    imgUrl: "/images/studio.png",
+    imgUrl: "/images/studio.webp",
     btnColor: "secondary",
     titleColor: APP_COLORS.white,
     contentColor: APP_COLORS.white,
@@ -39,7 +39,7 @@ export const homeSlideData = [
     title: "Our AI Analysis Engine",
     message:
       "Say hello to flawless skin with our revolutionary Skin Analysis AI. Our intelligent system evaluates your skin’s unique characteristics and lifestyle factors to recommend the perfect products for you. Achieve your best skin ever with precision, care, and innovation..",
-    imgUrl: "/banners/Mb3.png",
+    imgUrl: "/banners/Mb3.webp",
     btnColor: "primary",
     titleColor: APP_COLORS.primary,
     contentColor: APP_COLORS.darkGray,
@@ -56,12 +56,12 @@ export const homeSkinroutenVideos = [
     title: "Skinrouten Video 1",
   },
   {
-    thubnail: "/images/6.png",
+    thubnail: "/images/6.webp",
     videoUrl: "/videos/6.mp4",
     title: "Skinrouten Video 1",
   },
   {
-    thubnail: "/images/2.png",
+    thubnail: "/images/2.webp",
     videoUrl:
       "https://leafwater.in/cdn/shop/videos/c/vp/396aac57a7aa459bb941c510a147b4f0/396aac57a7aa459bb941c510a147b4f0.HD-1080p-7.2Mbps-31452070.mp4?v=0",
     title: "Skinrouten Video 2",
@@ -93,8 +93,8 @@ export const homeClientTestimonials = [
     after: "/testimonials/1-after.webp",
   },
   {
-    before: "/testimonials/2-before.jpg",
-    after: "/testimonials/2-after.jpg",
+    before: "/testimonials/2-before.webp",
+    after: "/testimonials/2-after.webp",
   },
   {
     before: "/testimonials/3-before.webp",
@@ -105,8 +105,8 @@ export const homeClientTestimonials = [
     after: "/testimonials/1-after.webp",
   },
   {
-    before: "/testimonials/2-before.jpg",
-    after: "/testimonials/2-after.jpg",
+    before: "/testimonials/2-before.webp",
+    after: "/testimonials/2-after.webp",
   },
   {
     before: "/testimonials/3-before.webp",
@@ -415,7 +415,7 @@ export const leafWaterProducts = [
         _id: 2,
         title: `URBAN VEDA
         PURIFYING`,
-        image: "/products/oil-skin/bundle-2/2.jpg",
+        image: "/products/oil-skin/bundle-2/2.webp",
       },
       {
         _id: 3,
@@ -431,7 +431,7 @@ export const leafWaterProducts = [
       {
         _id: 5,
         title: `PURIFYING`,
-        image: "/products/oil-skin/bundle-2/5.jpg",
+        image: "/products/oil-skin/bundle-2/5.webp",
       },
     ],
   },
@@ -445,13 +445,13 @@ export const leafWaterProducts = [
       {
         _id: 1,
         title: "Oily Skin Revival Bundle 4",
-        image: `/images/oily-skin.jpg`,
+        image: `/images/oily-skin.webp`,
       },
       {
         _id: 2,
         title: `CLAYVEDA 5X
         DETAN POWDERED`,
-        image: "/products/oil-skin/bundle-4/2.jpg",
+        image: "/products/oil-skin/bundle-4/2.webp",
       },
       {
         _id: 3,
@@ -620,12 +620,12 @@ export const leafWaterProducts = [
       {
         _id: 3,
         title: `CETAPHIL BRIGHT HEALTHY RADIANCE BRIGHTNESS REFRESHING TONER 150ML`,
-        image: "/products/senstive-skin/bundle-1/3.jpg",
+        image: "/products/senstive-skin/bundle-1/3.webp",
       },
       {
         _id: 4,
         title: `CETAPHIL DAM ULTRA HYDRATING LOTION 100GM`,
-        image: "/products/senstive-skin/bundle-1/4.jpg",
+        image: "/products/senstive-skin/bundle-1/4.webp",
       },
       {
         _id: 5,
@@ -710,7 +710,7 @@ export const leafWaterProducts = [
       {
         _id: 5,
         title: `TURMERIC SHIELD`,
-        image: "/products/normal-skin/bundle-4/5.jpeg",
+        image: "/products/normal-skin/bundle-4/5.webp",
       },
     ],
   },
@@ -945,7 +945,7 @@ export const leafWaterProducts = [
       {
         _id: 6,
         title: `DERMA CO 1% HYALURONIC AQUA GEL SUNSCREEN`,
-        image: "/products/dry-skin/bundle-2/6.jpg",
+        image: "/products/dry-skin/bundle-2/6.webp",
       },
     ],
   },
@@ -1018,7 +1018,7 @@ export const socialMedia = [
 export const services = {
   wedding: [
     {
-      image: "/services/couple_glow.png",
+      image: "/services/couple_glow.webp",
       title: `Couple Glow`,
       description: `Indulge in a luxurious couple's glow treatment, designed to rejuvenate and refresh your skin together. Enjoy a
 relaxing experience that leaves both of you with a radiant, youthful glow.`,
@@ -1056,7 +1056,7 @@ and glowing.`,
   ],
   occasions: [
     {
-      image: "/services/led_glow.png",
+      image: "/services/led_glow.webp",
       title: `Led Facial Glow`,
       description: `LED treatment uses targeted light therapy to address various skin concerns, such as acne, wrinkles, and
 inflammation. By stimulating collagen production and promoting healing, it leaves your skin looking
@@ -1089,7 +1089,7 @@ complexion with consistent use. `,
       price: "3999",
     },
     {
-      image: "/services/3.png",
+      image: "/services/3.webp",
       title: `Fruit Peel Glow`,
       description: `Fruit peel treatments use natural fruit acids to exfoliate and refresh the skin, removing dead cells and
 promoting cell renewal. This treatment helps brighten the complexion, smooth texture, and restore a

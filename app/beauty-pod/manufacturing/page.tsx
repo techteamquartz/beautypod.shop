@@ -9,7 +9,7 @@ const Manufacturing = () => {
       <div className="w-full">
         <Image
           alt="Manufacturing facility for skincare Beauty POD"
-          src="/beauty-pod/images/inhouse.png"
+          src="/beauty-pod/images/inhouse.webp"
           width={1920}
           height={800}
           className="aspect-[7/4] sm:aspect-[7/3] md:aspect-[7/2.5] lg:aspect-[7/2] w-full object-cover"
@@ -28,7 +28,7 @@ const Manufacturing = () => {
             <div className="relative h-64 sm:h-80 md:h-96 lg:h-auto lg:-ml-8 lg:w-full lg:grow xl:ml-0">
               <Image
                 alt="In-house production facility for skincare Beauty POD"
-                src="/beauty-pod/images/inhouse.png"
+                src="/beauty-pod/images/inhouse.webp"
                 width={800}
                 height={600}
                 className="rounded-lg h-full w-full object-cover object-center shadow-md lg:absolute lg:inset-0 lg:size-full"
@@ -113,7 +113,7 @@ const Manufacturing = () => {
             <div className="relative h-64 sm:h-80 md:h-96 lg:h-auto lg:-ml-8 lg:w-full lg:grow xl:ml-0">
               <Image
                 alt="White labeling options for Beauty POD"
-                src="/beauty-pod/images/inhouse.png"
+                src="/beauty-pod/images/inhouse.webp"
                 width={800}
                 height={600}
                 className="rounded-lg h-full w-full object-cover object-center shadow-md lg:absolute lg:inset-0 lg:size-full"

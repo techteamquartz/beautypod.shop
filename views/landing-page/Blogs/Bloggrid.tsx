@@ -7,17 +7,17 @@ import BlogCard from "./Blogcard";
 const blogPosts = [
   {
     title: "Hydra Facial",
-    image: "/services/1.png",
+    image: "/services/1.webp",
     slug: "hydra-facial",
   },
   {
     title: "Sali DS Peel Glow",
-    image: "/services/2.png",
+    image: "/services/2.webp",
     slug: "sali-ds-peel-glow",
   },
   {
     title: "The BB Glow Treatment",
-    image: "/services/3.png",
+    image: "/services/3.webp",
     slug: "bb-glow-treatment",
   },
 ];

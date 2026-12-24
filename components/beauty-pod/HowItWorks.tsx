@@ -90,7 +90,7 @@ export default function HowItWorks() {
                 <SwiperSlide>
                   <div className="relative w-full h-full" style={{ display: 'block', overflow: 'hidden', height: '100%' }}>
                     <Image
-                      src="/beauty-pod/images/scan-face.png"
+                      src="/beauty-pod/images/scan-face.webp"
                       alt="Scan your face"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
@@ -102,7 +102,7 @@ export default function HowItWorks() {
                 <SwiperSlide>
                   <div className="relative w-full h-full" style={{ display: 'block', overflow: 'hidden', height: '100%' }}>
                     <Image
-                      src="/beauty-pod/images/scan_complete.png"
+                      src="/beauty-pod/images/scan_complete.webp"
                       alt="Answer a few simple questions"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
@@ -114,7 +114,7 @@ export default function HowItWorks() {
                 <SwiperSlide>
                   <div className="relative w-full h-full" style={{ display: 'block', overflow: 'hidden', height: '100%' }}>
                     <Image
-                      src="/beauty-pod/images/get-report.png"
+                      src="/beauty-pod/images/get-report.webp"
                       alt="Get your skin profile"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
@@ -126,7 +126,7 @@ export default function HowItWorks() {
                 <SwiperSlide>
                   <div className="relative w-full h-full" style={{ display: 'block', overflow: 'hidden', height: '100%' }}>
                     <Image
-                      src="/beauty-pod/images/payment.png"
+                      src="/beauty-pod/images/payment.webp"
                       alt="Personalized product recommendations"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
@@ -138,7 +138,7 @@ export default function HowItWorks() {
                 <SwiperSlide>
                   <div className="relative w-full h-full" style={{ display: 'block', overflow: 'hidden', height: '100%' }}>
                     <Image
-                      src="/beauty-pod/images/payment.png"
+                      src="/beauty-pod/images/payment.webp"
                       alt="Buy directly from machine"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"

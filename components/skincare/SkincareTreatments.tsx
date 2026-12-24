@@ -27,19 +27,19 @@ const treatmentsData: TreatmentProps[] = [
   {
     title: "Hydrafacial",
     subtitle: "Skin Treatment",
-    image: "/images/treatments/1.png", // Update path as needed
+    image: "/images/treatments/1.webp", // Update path as needed
     link: "/treatments/hydrafacial",
   },
   {
     title: "Sali DS Peel Glow",
     subtitle: "Skin Treatment",
-    image: "/images/treatments/2.png", // Update path as needed
+    image: "/images/treatments/2.webp", // Update path as needed
     link: "/treatments/sali-ds-peel",
   },
   {
     title: "BB Glow Treatment",
     subtitle: "Skin Treatment",
-    image: "/images/treatments/3.jpg", // Update path as needed
+    image: "/images/treatments/3.webp", // Update path as needed
     link: "/treatments/bb-glow",
   },
 ];

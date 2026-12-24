@@ -21,7 +21,7 @@ const EventHero = () => {
   return (
     <Box
       sx={{
-        backgroundImage: "url('/banners/event-banner.png')",
+        backgroundImage: "url('/banners/event-banner.webp')",
         backgroundSize: "cover",
         backgroundPosition: { xs: "75%", sm: "center" },
         backgroundRepeat: "no-repeat",

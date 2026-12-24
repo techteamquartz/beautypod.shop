@@ -18,7 +18,7 @@ const GlowSection: React.FC<GlowSectionProps> = ({
   scanNowText = "Scan Now",
   reachOutLink = "/contactUs",
   scanNowLink = "https://skincare.leafwater.in/",
-  backgroundImage = "/banners/service.jpg"
+  backgroundImage = "/banners/service.webp"
 }) => {
   return (
     <section className="relative w-full h-[400px] md:h-[500px] overflow-hidden">

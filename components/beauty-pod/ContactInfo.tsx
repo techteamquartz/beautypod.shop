@@ -163,7 +163,7 @@ export default function ContactInfo() {
                 <div className="flex-grow flex items-center justify-center">
                   <div className="relative h-64 w-64 rounded-full overflow-hidden border-4 border-gray-200">
                     <Image
-                      src="/beauty-pod/images/unparalled.png"
+                      src="/beauty-pod/images/unparalled.webp"
                       alt="AI Skincare Beauty POD"
                       fill
                       style={{ objectFit: "cover" }}

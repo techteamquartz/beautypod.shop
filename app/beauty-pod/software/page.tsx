@@ -15,7 +15,7 @@ const SoftwarePage = () => {
       <div className="w-full">
         <Image
           alt="Manufacturing facility for skincare beauty pods"
-          src="/beauty-pod/images/software_2.png"
+          src="/beauty-pod/images/software_2.webp"
           width={1920}
           height={800}
           className="aspect-[7/4] sm:aspect-[7/3] md:aspect-[7/2.5] lg:aspect-[7/2] w-full object-cover"
@@ -48,7 +48,7 @@ const SoftwarePage = () => {
             <div className="relative h-64 sm:h-80 md:h-96 lg:h-[500px] w-full">
               <Image
                 alt="Skincare Technology Interface"
-                src="/beauty-pod/images/get-report.png"
+                src="/beauty-pod/images/get-report.webp"
                 fill
                 className="rounded-lg object-cover object-center shadow-md"
               />
@@ -112,7 +112,7 @@ const SoftwarePage = () => {
             <div className="relative h-64 sm:h-80 md:h-96 lg:h-[500px] w-full">
               <Image
                 alt="Skincare Technology Interface"
-                src="/beauty-pod/images/vm.jpeg"
+                src="/beauty-pod/images/vm.webp"
                 fill
                 className="rounded-lg object-cover object-center shadow-md"
               />

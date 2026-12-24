@@ -46,7 +46,7 @@ export default function CustomBusinessSection() {
           >
             <div className="mx-auto w-[100%] h-[100%] sm:w-[80%] sm:h-[80%] md:w-[70%] md:h-[70%] lg:w-[60%] lg:h-[60%] xl:w-[60%] xl:h-[60%] relative">
               <Image
-                src="/beauty-pod/Newimages/main_machine2.png"
+                src="/beauty-pod/Newimages/main_machine2.webp"
                 alt="AI Powered Skincare Beauty POD"
                 width={300}
                 height={300}

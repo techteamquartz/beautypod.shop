@@ -19,7 +19,7 @@ interface AllBlogContent {
 
 export const allBlogContent: AllBlogContent = {
   "hydra-facial": {
-    image: "/services/1.png",
+    image: "/services/1.webp",
     title:
       "Hydrafacial Glow Treatment: The Ultimate Skin Rejuvenation Experience",
     subtitle:
@@ -54,7 +54,7 @@ export const allBlogContent: AllBlogContent = {
     ],
   },
   "sali-ds-peel-glow": {
-    image: "/services/2.png", // Image for the hero section of this specific blog
+    image: "/services/2.webp", // Image for the hero section of this specific blog
     title: "Unlock Radiant Skin with Sali DS Peel Glow Treatment",
     subtitle:
       "If you struggle with oily skin, frequent breakouts, blackheads, or a dull complexion, this treatment is ideal for you. It’s also suitable for individuals dealing with uneven skin tone, acne scars, or rough texture",
@@ -88,7 +88,7 @@ export const allBlogContent: AllBlogContent = {
     ],
   },
   "bb-glow-treatment": {
-    image: "/services/3.png", // Image for the hero section of this specific blog
+    image: "/services/3.webp", // Image for the hero section of this specific blog
     title: "Discover the Secret to Radiant Skin: The BB Glow Treatment",
     subtitle:
       "In the ever-evolving world of skincare, one treatment has been steadily gaining attention for its ability to deliver radiant, flawless skin without the need for heavy makeup—<strong>BB Glow Treatment</strong>. Originating in South Korea, the land of skincare innovation, BB Glow offers an instant solution to dull, uneven skin tones, leaving your face glowing with a semi-permanent foundation effect.",

@@ -32,7 +32,7 @@ const HomePage = () => {
         description="BeautyPod skincare studio blends expert care with AI driven skin analysis to offer natural, personalized treatments."
         buttonText="GET STARTED"
         buttonUrl="https://skincare.leafwater.in/"
-        imageSrc="/images/scan_face.png"
+        imageSrc="/images/scan_face.webp"
       /> */}
       <TestimonialsSlider />
       <SkincareTreatments />

@@ -33,7 +33,7 @@ export default function InvestmentCTA() {
       {/* Background image */}
       <div className="absolute inset-0 w-full h-full">
         <Image 
-          src="/beauty-pod/images/bgimage.png" 
+          src="/beauty-pod/images/bgimage.webp" 
           alt="Beauty PODs" 
           fill 
           className="object-cover opacity-70"

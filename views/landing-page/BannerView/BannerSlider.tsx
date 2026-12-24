@@ -80,8 +80,8 @@
 //               <HomeBannerImageSlideView
 //                 imageUrl={
 //                   isXsDevice
-//                     ? "/banners/fathersday.png"
-//                     : "/banners/fathersday.png"
+//                     ? "/banners/fathersday.webp"
+//                     : "/banners/fathersday.webp"
 //                 }
 //               />
 //             </SwiperSlide> */}
