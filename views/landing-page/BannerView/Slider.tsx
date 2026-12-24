@@ -186,7 +186,7 @@ const HomeBannerSlideView = ({ data }: HomeBannerSlideViewProps) => {
             <Box
               component="div"
               className="marquee_sliding"
-              sx={{ backgroundImage: `url(/banners/skincare_bg.png)` }}             
+              sx={{ backgroundImage: `url(/banners/skincare_bg.webp)` }}             
             ></Box>           
           </Marquee>           
           <Box component="div" className="overly_layer">

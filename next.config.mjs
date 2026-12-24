@@ -18,6 +18,9 @@ const nextConfig = {
     ];
   },
   images: {
+    // Images are already compressed, so serve them directly. This avoids
+    // Vercel's paid image resizing, which fails with a 402 once the quota is used.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",

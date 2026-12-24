@@ -170,7 +170,7 @@ const ContentSlide = ({ isMobile }: { isMobile: boolean }) => (
   <Box
     sx={{
       ...HERO_FRAME_SX,
-      backgroundImage: "url('/banners/leaf.png')",
+      backgroundImage: "url('/banners/leaf.webp')",
       backgroundSize: "cover",
       backgroundPosition: { xs: "78% center", sm: "70% center", md: "center" },
       backgroundRepeat: "no-repeat",

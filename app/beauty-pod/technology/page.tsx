@@ -15,7 +15,7 @@ const TechnologyPage = () => {
       <div className="w-full">
         <Image
           alt="Manufacturing facility for skincare beauty pod"
-          src="/beauty-pod/images/technology.png"
+          src="/beauty-pod/images/technology.webp"
           width={1920}
           height={800}
           className="aspect-[7/4] sm:aspect-[7/3] md:aspect-[7/2.5] lg:aspect-[7/2] w-full object-cover"
@@ -45,7 +45,7 @@ const TechnologyPage = () => {
             <div className="relative h-64 sm:h-80 md:h-96 lg:h-[500px] w-full">
               <Image
                 alt="AI Powered Skincare Beauty POD"
-                src="/beauty-pod/images/ai-engine.png"
+                src="/beauty-pod/images/ai-engine.webp"
                 fill
                 className="rounded-lg object-cover object-center shadow-md"
               />
@@ -78,7 +78,7 @@ const TechnologyPage = () => {
             <div className="relative h-64 sm:h-80 md:h-96 lg:h-[500px] w-full">
               <Image
                 alt="GentleCare Dispensing Technology"
-                src="/beauty-pod/images/dispensing.png"
+                src="/beauty-pod/images/dispensing.webp"
                 fill
                 className="rounded-lg object-cover object-center shadow-md"
               />
@@ -110,7 +110,7 @@ const TechnologyPage = () => {
             <div className="relative h-64 sm:h-80 md:h-96 lg:h-[500px] w-full">
               <Image
                 alt="FlexiClip Merchandising System"
-                src="/beauty-pod/images/flexi-clip.png"
+                src="/beauty-pod/images/flexi-clip.webp"
                 fill
                 className="rounded-lg object-cover object-center shadow-md"
               />
@@ -142,7 +142,7 @@ const TechnologyPage = () => {
             <div className="relative h-64 sm:h-80 md:h-96 lg:h-[500px] w-full">
               <Image
                 alt="Secure Intelligent Retrieval System"
-                src="/beauty-pod/images/Intelligent.png"
+                src="/beauty-pod/images/Intelligent.webp"
                 fill
                 className="rounded-lg object-cover object-center shadow-md"
               />
@@ -174,7 +174,7 @@ const TechnologyPage = () => {
             <div className="relative h-64 sm:h-80 md:h-96 lg:h-[500px] w-full">
               <Image
                 alt="Hygiene and Safety Features"
-                src="/beauty-pod/images/Hygiene.png"
+                src="/beauty-pod/images/Hygiene.webp"
                 fill
                 className="rounded-lg object-cover object-center shadow-md"
               />

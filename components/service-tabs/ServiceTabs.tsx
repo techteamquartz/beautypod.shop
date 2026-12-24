@@ -163,7 +163,7 @@ const defaultServices: Service[] = [
     description:
       "Rejuvenate together. A dual facial experience designed to refresh, relax, and leave both partners glowing.",
     price: "18,999",
-    image: "/services/couple_glow.png",
+    image: "/services/couple_glow.webp",
     category: "elegant",
   },
   {
@@ -199,7 +199,7 @@ const defaultServices: Service[] = [
     description:
       "LED treatment uses targeted light therapy to address various skin concerns, such as acne, wrinkles, and inflammation.",
     price: "6,999",
-    image: "/services/led_glow.png",
+    image: "/services/led_glow.webp",
     category: "elegant",
   },
   {

@@ -13,7 +13,7 @@ const ContactUsHeader: React.FC<ContactUsHeaderProps> = ({
       <div 
         className="absolute inset-0  backdrop-blur-sm"
         style={{
-          backgroundImage: 'url("/beauty-pod/images/bgimage.png")',
+          backgroundImage: 'url("/beauty-pod/images/bgimage.webp")',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat',

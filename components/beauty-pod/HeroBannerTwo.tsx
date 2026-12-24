@@ -11,7 +11,7 @@ const HeroBannerTwo = () => {
   }, []);
 
   return (
-    <div className="relative h-screen overflow-hidden bg-[url('/beauty-pod/images/bgimage.png')] bg-cover bg-center">
+    <div className="relative h-screen overflow-hidden bg-[url('/beauty-pod/images/bgimage.webp')] bg-cover bg-center">
       {/* Overlay for better text readability */}
 
       {/* Main content container */}
@@ -75,7 +75,7 @@ const HeroBannerTwo = () => {
             ></div>
             {/* Beauty POD image */}
             <Image
-              src="/beauty-pod/Newimages/mainimages.png"
+              src="/beauty-pod/Newimages/mainimages.webp"
               alt="AI Powered Skincare Beauty POD"
               width={320}
               height={500}

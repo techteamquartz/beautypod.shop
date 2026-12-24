@@ -42,7 +42,7 @@ const MembershipPage = () => {
       </Box>
       <SplitSection
         maxWidth="xl"
-        imageUrl="/images/9.png"
+        imageUrl="/images/9.webp"
         title="HOLLISTIC SKIN HEALTH"
         description="Improve your skin from the inside out with regimens that promote long-term wellness."
         imageOnRight={true}
@@ -50,7 +50,7 @@ const MembershipPage = () => {
       />
       <SplitSection
         maxWidth="xl"
-        imageUrl="/images/8.png"
+        imageUrl="/images/8.webp"
         title="YOUTHFUL APPEARENCE AND PREVENTION"
         description="Target early signs of aging with care designed to maintain a youthful complexion."
         imageOnRight={false}
@@ -58,7 +58,7 @@ const MembershipPage = () => {
       />
       <SplitSection
         maxWidth="xl"
-        imageUrl="/images/11.png"
+        imageUrl="/images/11.webp"
         title="LONG TERM PROGRAMS"
         description="Structured plans and ongoing assessments for lasting results year after year."
         imageOnRight={true}
@@ -66,7 +66,7 @@ const MembershipPage = () => {
       />
       <SplitSection
         maxWidth="xl"
-        imageUrl="/images/10.png"
+        imageUrl="/images/10.webp"
         title="EXPERT GUIDANCE"
         description="Regular access to a skincare expert to develop healthy, glowing skin habits."
         imageOnRight={false}
@@ -74,7 +74,7 @@ const MembershipPage = () => {
       />
       <SplitSection
         maxWidth="xl"
-        imageUrl="/images/12.png"
+        imageUrl="/images/12.webp"
         title="SCIENTIFICALLY PROVEN REGIMEN"
         description="Follow a curated routine with top-tier products and methods, no guesswork needed. Exclusive Savings: Enjoy competitive pricing on premium, super-premium, and luxury skincare brands."
         imageOnRight={true}

@@ -58,7 +58,7 @@ export default function ServicesOverview() {
       className="py-8 sm:py-24 md:py-28 lg:py-32 text-white relative bg-cover bg-center"
       style={{
         backgroundImage:
-          'linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("/beauty-pod/images/service_bg.png")',
+          'linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("/beauty-pod/images/service_bg.webp")',
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
