@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* HTML: <div class="ribbon">Your text content</div> */
+.ribbon {
+  font-size: 14px;
+  font-weight: bold;
+  color: white
+}
+
+.ribbon {
+  --f: 0.5em;
+  /* control the folded part*/
+  --r: 0.8em;
+  /* control the ribbon shape */
+  width: 150px;
+  position: absolute;
+  top: 20px;
+  left: calc(-1 * var(--f));
+  padding-inline: 0.25em;
+  line-height: 1.8;
+  background: #cc333f;
+  border-bottom: var(--f) solid #0005;
+  border-right: var(--r) solid #0000;
+  clip-path: polygon(
+    0 0,
+    0 calc(100% - var(--f)),
+    var(--f) 100%,
+    var(--f) calc(100% - var(--f)),
+    100% calc(100% - var(--f)),
+    calc(100% - var(--r)) calc(50% - var(--f) / 2),
+    100% 0
+  );
+}
